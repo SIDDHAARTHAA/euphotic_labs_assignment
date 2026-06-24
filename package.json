@@ -1,0 +1,22 @@
+{
+  "name": "euphotic-labs-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev --workspace frontend\"",
+    "dev:server": "node --watch server.js",
+    "build": "npm run build --workspace frontend",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
